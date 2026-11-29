@@ -77,6 +77,7 @@ mod prints;
 mod raai_scoping;
 mod rary;
 mod returning_from_loops;
+mod returning_with_dyn;
 mod scope_and_shadowing;
 mod searching_iterator_cloures;
 mod static_lifetimes;
@@ -213,4 +214,5 @@ fn main() {
     elision::describe();
     traits::describe();
     derive::describe();
+    returning_with_dyn::describe();
 }
