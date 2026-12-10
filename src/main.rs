@@ -67,6 +67,7 @@ mod mutability;
 mod mutable_scoping;
 mod nesting_loop_with_labels;
 mod new_type_idiom_generics;
+mod operator_overloading;
 mod output_functions;
 mod ownership_and_moves;
 mod partial_moves;
@@ -215,4 +216,5 @@ fn main() {
     traits::describe();
     derive::describe();
     returning_with_dyn::describe();
+    operator_overloading::describe();
 }
