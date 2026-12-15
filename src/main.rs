@@ -29,6 +29,7 @@ mod const_global_static;
 mod declare_first;
 mod derive;
 mod diverging_functions;
+mod drop;
 mod elision;
 mod empty_bounds_generics;
 mod enum_c_like;
@@ -217,4 +218,5 @@ fn main() {
     derive::describe();
     returning_with_dyn::describe();
     operator_overloading::describe();
+    drop::describe();
 }
