@@ -54,6 +54,7 @@ mod implementation_generics;
 mod inference;
 mod input_functions;
 mod iterator_closures;
+mod iterators;
 mod let_else_flow;
 mod lifetimes;
 mod linked_list_enum;
@@ -219,4 +220,5 @@ fn main() {
     returning_with_dyn::describe();
     operator_overloading::describe();
     drop::describe();
+    iterators::describe();
 }
