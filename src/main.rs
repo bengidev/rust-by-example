@@ -50,6 +50,7 @@ mod guards_match_arms;
 mod higher_order_functions;
 mod if_and_else;
 mod if_let_flow;
+mod impl_trait;
 mod implementation_generics;
 mod inference;
 mod input_functions;
@@ -221,4 +222,5 @@ fn main() {
     operator_overloading::describe();
     drop::describe();
     iterators::describe();
+    impl_trait::describe();
 }
