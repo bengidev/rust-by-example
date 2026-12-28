@@ -22,6 +22,7 @@ mod bounds;
 mod bounds_generics;
 mod capturing_closures;
 mod casting;
+mod clone_and_copy;
 mod closures;
 mod closures_as_input_params;
 mod coercion;
@@ -223,4 +224,5 @@ fn main() {
     drop::describe();
     iterators::describe();
     impl_trait::describe();
+    clone_and_copy::describe();
 }
