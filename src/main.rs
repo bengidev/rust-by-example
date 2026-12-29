@@ -91,6 +91,7 @@ mod structs;
 mod structs_lifetimes;
 mod structs_match_arms;
 mod super_and_self;
+mod supertraits;
 mod test_case_phantom_type_generics;
 mod the_ref_pattern;
 mod to_and_from_strings;
@@ -225,4 +226,5 @@ fn main() {
     iterators::describe();
     impl_trait::describe();
     clone_and_copy::describe();
+    supertraits::describe();
 }
